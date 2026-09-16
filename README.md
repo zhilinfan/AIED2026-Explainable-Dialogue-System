@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2604.22237"><strong>Paper</strong></a> ·
-  <a href="./assets/AIED2026_Poster.pdf"><strong>Poster</strong></a> ·
+  <a href="./poster.pdf"><strong>Poster</strong></a> ·
   <a href="#citation"><strong>Citation</strong></a>
 </p>
 <p align="center">
