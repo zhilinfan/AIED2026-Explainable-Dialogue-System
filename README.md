@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://macos-typora-imagebed.oss-cn-beijing.aliyuncs.com/imgmacos/202604231412945.png" alt="AIED 2026 Seoul emblem" width="100">
+  <img src="./assets/aied2026-logo.png" alt="AIED 2026 Seoul emblem" width="100">
 </p>
 
 <h1 align="center">Tell Me Why</h1>
